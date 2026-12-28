@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mixins]]
+config = "justenoughthreads.mixins.json"
+
+[[mods]]
+modId = "justenoughthreads"
+version = "0.14.2-mq.8-jei484.269.1"
+displayName = "Just Enough Threads"
+authors = "Tonywww"
+description = "Speeds up JEI startup with budgeted ingredient indexing, asynchronous startup work, and targeted recipe optimizations."
+
+[[dependencies.justenoughthreads]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.justenoughthreads]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.justenoughthreads]]
+modId = "jei"
+type = "required"
+versionRange = "[19.76.1.484]"
+ordering = "AFTER"
+side = "CLIENT"
